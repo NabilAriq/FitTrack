@@ -50,15 +50,6 @@ Kalori per Menit = (MET × BMR) / (24 × 60)
 Kalori Terbakar  = Kalori per Menit × Durasi (menit)
 ```
 
-**Level Aktivitas:**
-
-| Level | Deskripsi | Faktor |
-|---|---|---|
-| 1 | Jarang olahraga (aktivitas ringan sehari-hari) | 1.2 |
-| 2 | Ringan (olahraga 1–3 hari/minggu) | 1.375 |
-| 3 | Sedang (olahraga 3–5 hari/minggu) | 1.55 |
-| 4 | Berat (olahraga 6–7 hari/minggu) | 1.725 |
-
 ---
 
 ## 📖 Penjelasan Fitur
@@ -71,6 +62,7 @@ Pilih jenis olahraga dari daftar, masukkan durasi (menit), dan FitTrack otomatis
 
 ### 3️⃣ Tambah Varian Olahraga
 Tidak menemukan olahraga yang kamu lakukan di daftar? Tambahkan sendiri — cukup masukkan nama dan nilai MET (intensitas olahraga).
+
 ---
 
 ## 🛠️ Teknologi

@@ -1,6 +1,6 @@
 # 🏃 FitTrack — Kalkulator Kalori Harian & Log Olahraga
 
-**FitTrack** adalah aplikasi CLI (Command Line Interface) interaktif berbasis Python yang membantu pengguna menghitung kebutuhan kalori harian secara personal dan mencatat kalori yang terbakar dari aktivitas olahraga. Dibangun sebagai proyek tugas akhir mata kuliah **Struktur Data**, dengan arsitektur kode yang bersih, modular, dan mudah dikembangkan.
+**FitTrack** adalah aplikasi CLI (Command Line Interface) interaktif berbasis Python yang membantu pengguna menghitung kebutuhan kalori harian secara personal dan mencatat kalori yang terbakar dari aktivitas olahraga.  Dengan arsitektur kode yang bersih, modular, dan mudah dikembangkan.
 
 ---
 
